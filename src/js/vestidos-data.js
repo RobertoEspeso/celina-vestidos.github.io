@@ -59,7 +59,7 @@ window.vestidosData = {
       "imagenSecundaria": "src/assets/nuevos-lanzamientos/Miranda-2.webp",
       "nombreColor": "Verde / Azul Noche",
       "colorHex": [
-        "#3C9A5F",
+        "#008000",
         "#14213D"
       ],
       "tallasDisponibles": [
@@ -84,7 +84,7 @@ window.vestidosData = {
       "imagenPrincipal": "src/assets/nuevos-lanzamientos/Paulina.webp",
       "imagenSecundaria": "src/assets/nuevos-lanzamientos/Paulina-2.webp",
       "nombreColor": "Vinotinto",
-      "colorHex": "#7A1F3D",
+      "colorHex": "#58111A",
       "tallasDisponibles": [
         "XS"
       ],
@@ -107,8 +107,8 @@ window.vestidosData = {
       "imagenSecundaria": "src/assets/nuevos-lanzamientos/Katia-2.webp",
       "nombreColor": "Verde / Vinotinto",
       "colorHex": [
-        "#3C9A5F",
-        "#7A1F3D"
+        "#008000",
+        "#58111A"
       ],
       "tallasDisponibles": [
         "XS",
@@ -165,7 +165,6 @@ window.vestidosData = {
       "nombreVestido": "Vicky",
       "imagenPrincipal": "src/assets/eventos-formales/Vicky.webp",
       "imagenSecundaria": "src/assets/eventos-formales/Vicky-2.webp",
-
       "nombreColor": "Amarillo / Fucsia",
       "colorHex": [
         "#FFFF00",
@@ -251,6 +250,217 @@ window.vestidosData = {
         "XXL"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Gardenia%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Marcela",
+      "imagenPrincipal": "src/assets/eventos-formales/Marcela.webp",
+      "nombreColor": "Verde Menta",
+      "colorHex": "#98FF98",
+      "tallasDisponibles": [
+        "XL",
+        "XXL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Marcela%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Gracia",
+      "imagenPrincipal": "src/assets/eventos-formales/Gracia.webp",
+      "nombreColor": "Vinotinto",
+      "colorHex": "#58111A",
+      "tallasDisponibles": [
+        "S",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Gracia%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Cleo",
+      "imagenPrincipal": "src/assets/eventos-formales/Cleo.webp",
+      "nombreColor": "Azul Oscuro",
+      "colorHex": "#0000FF",
+      "tallasDisponibles": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Cleo%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Brisa",
+      "imagenPrincipal": "src/assets/eventos-formales/Brisa.webp",
+      "nombreColor": "Azul / Verde",
+      "colorHex": [
+        "#0000FF",
+        "#008000"
+      ],
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Brisa%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Nora",
+      "imagenPrincipal": "src/assets/eventos-formales/Nora.webp",
+      "nombreColor": "Borgoña",
+      "colorHex": "#6E0D25",
+      "tallasDisponibles": [
+        "XL",
+        "XXL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Nora%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Jacqueline",
+      "imagenPrincipal": "src/assets/eventos-formales/Jacqueline.webp",
+      "nombreColor": "Anaranjado",
+      "colorHex": "#FF8C00",
+      "tallasDisponibles": [
+        "XL",
+        "XXL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Jacqueline%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Giovana",
+      "imagenPrincipal": "src/assets/eventos-formales/Giovana.webp",
+      "nombreColor": "Azul / Verde",
+      "colorHex": [
+        "#0000FF",
+        "#008000"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Giovana%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Florencia",
+      "imagenPrincipal": "src/assets/eventos-formales/Florencia.webp",
+      "nombreColor": "Celeste / Amarillo",
+      "colorHex": [
+        "#87CEEB",
+        "#FFFF00"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Florencia%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Gia",
+      "imagenPrincipal": "src/assets/eventos-formales/Gia.webp",
+      "nombreColor": "Rojo",
+      "colorHex": "#FF0000",
+      "tallasDisponibles": [
+        "S",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Gia%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Alma",
+      "imagenPrincipal": "src/assets/graduacion/Alma.webp",
+      "nombreColor": "Azul / Magennta",
+      "colorHex": [
+        "#0000FF",
+        "#FF00FF"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "XL",
+        "XXL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Alma%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Moana",
+      "imagenPrincipal": "src/assets/graduacion/Moana.webp",
+      "nombreColor": "Amarillo/ Palo Rosa",
+      "colorHex": [
+        "#FFFF00",
+        "#DDA0DD"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Moana%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Belen",
+      "imagenPrincipal": "src/assets/graduacion/Belen.webp",
+      "nombreColor": "Verde / Azul",
+      "colorHex": [
+        "#008000",
+        "#0000FF"
+      ],
+      "tallasDisponibles": [
+        "XL",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Belen%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Margarita",
+      "imagenPrincipal": "src/assets/graduacion/Margarita.webp",
+      "nombreColor": "Celeste",
+      "colorHex": "#87CEEB",
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Margarita%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Fanny",
+      "imagenPrincipal": "src/assets/dia-tarde/Fanny.webp",
+      "nombreColor": "Celeste",
+      "colorHex": "#87CEEB",
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Fanny%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Margot",
+      "imagenPrincipal": "src/assets/campo/Margot.webp",
+      "nombreColor": "Verde Oscuro",
+      "colorHex": "#006400",
+      "tallasDisponibles": [
+        "S"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Margot%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Andrea",
+      "imagenPrincipal": "src/assets/graduacion/Andrea.webp",
+      "nombreColor": "Terracota",
+      "colorHex": "#E2725B",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Andrea%20de%20la%20categoria%20Eventos%20Formales"
+    },
+    {
+      "nombreVestido": "Romina",
+      "imagenPrincipal": "src/assets/noche/Romina.webp",
+      "nombreColor": "Verde",
+      "colorHex": "#008000",
+      "tallasDisponibles": [
+        "XS",
+        "S"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Romina%20de%20la%20categoria%20Eventos%20Formales"
     }
   ],
   "Graduacion": [
@@ -260,7 +470,7 @@ window.vestidosData = {
       "nombreColor": "Azul / Magennta",
       "colorHex": [
         "#0000FF",
-        "#808080"
+        "#FF00FF"
       ],
       "tallasDisponibles": [
         "M",
@@ -379,6 +589,19 @@ window.vestidosData = {
         "M"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Andrea%20de%20la%20categoria%20Graduacion"
+    },
+    {
+      "nombreVestido": "Fanny",
+      "imagenPrincipal": "src/assets/dia-tarde/Fanny.webp",
+      "nombreColor": "Celeste",
+      "colorHex": "#87CEEB",
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Fanny%20de%20la%20categoria%20Graduacion"
     }
   ],
   "Dia- Tarde": [
@@ -502,6 +725,17 @@ window.vestidosData = {
         "M"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Estefany%20de%20la%20categoria%20Dia-%20Tarde"
+    },
+    {
+      "nombreVestido": "Daisy",
+      "imagenPrincipal": "src/assets/campo/Daisy.webp",
+      "nombreColor": "Melón",
+      "colorHex": "#FEBAAD",
+      "tallasDisponibles": [
+        "S",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Daisy%20de%20la%20categoria%20Dia-%20Tarde"
     }
   ],
   "Noche": [
@@ -619,6 +853,108 @@ window.vestidosData = {
         "M"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Gigi%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Rafaela",
+      "imagenPrincipal": "src/assets/noche/Rafaela.webp",
+      "nombreColor": "Azul",
+      "colorHex": "#0000FF",
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Rafaela%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Raviola",
+      "imagenPrincipal": "src/assets/noche/Raviola.webp",
+      "nombreColor": "Rojo",
+      "colorHex": "#FF0000",
+      "tallasDisponibles": [
+        "S",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Raviola%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Soraya",
+      "imagenPrincipal": "src/assets/noche/Soraya.webp",
+      "nombreColor": "Verde",
+      "colorHex": "#008000",
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Soraya%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Manu",
+      "imagenPrincipal": "src/assets/noche/Manu.webp",
+      "nombreColor": "Palo Rosa",
+      "colorHex": "#DDA0DD",
+      "tallasDisponibles": [
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Manu%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Adriele",
+      "imagenPrincipal": "src/assets/noche/Adriele.webp",
+      "nombreColor": "Vinotinto",
+      "colorHex": "#58111A",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Adriele%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Margot",
+      "imagenPrincipal": "src/assets/campo/Margot.webp",
+      "nombreColor": "Verde Oscuro",
+      "colorHex": "#006400",
+      "tallasDisponibles": [
+        "S"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Margot%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Carina",
+      "imagenPrincipal": "src/assets/campo/Carina.webp",
+      "imagenSecundaria": "src/assets/campo/Carina-2.webp",
+      "nombreColor": "Azul",
+      "colorHex": "#0000FF",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Carina%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Madison",
+      "imagenPrincipal": "src/assets/eventos-formales/Madison.webp",
+      "imagenSecundaria": "src/assets/eventos-formales/Madison-2.webp",
+      "imagenTerciaria": "src/assets/eventos-formales/Madison-3.webp",
+      "nombreColor": "Azul Oscuro",
+      "colorHex": "#0000FF",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Madison%20de%20la%20categoria%20Noche"
+    },
+    {
+      "nombreVestido": "Alaia",
+      "imagenPrincipal": "src/assets/campo/Alaia.webp",
+      "nombreColor": "Azul / Negro",
+      "colorHex": [
+        "#0000FF",
+        "#000000"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Alaia%20de%20la%20categoria%20Noche"
     }
   ],
   "Campo": [
@@ -626,13 +962,16 @@ window.vestidosData = {
       "nombreVestido": "Olivia",
       "imagenPrincipal": "src/assets/campo/Olivia.webp",
       "imagenSecundaria": "src/assets/campo/Olivia-2.webp",
-      "nombreColor": "Verde",
-      "colorHex": "#008000",
+      "nombreColor": "Verde / Palo Rosa",
+      "colorHex": [
+        "#008000",
+        "#DDA0DD"
+      ],
       "tallasDisponibles": [
         "XS",
         "S",
-        "S",
-        "M"
+        "M",
+        "L"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Olivia%20de%20la%20categoria%20Campo"
     },
@@ -735,6 +1074,244 @@ window.vestidosData = {
         "L"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Giselle%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Luna",
+      "imagenPrincipal": "src/assets/campo/Luna.webp",
+      "nombreColor": "Fucsia / Turquesa / Celeste",
+      "colorHex": [
+        "#FF00FF",
+        "#40E0D0",
+        "#87CEEB"
+      ],
+      "tallasDisponibles": [
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Luna%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Liza",
+      "imagenPrincipal": "src/assets/campo/Liza.webp",
+      "nombreColor": "Fucsia",
+      "colorHex": "#FF00FF",
+      "tallasDisponibles": [
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Liza%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Orquidea",
+      "imagenPrincipal": "src/assets/campo/Orquidea.webp",
+      "nombreColor": "Magenta",
+      "colorHex": "#FF00FF",
+      "tallasDisponibles": [
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Orquidea%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Melinda",
+      "imagenPrincipal": "src/assets/campo/Melinda.webp",
+      "nombreColor": "Azul / Fucsia",
+      "colorHex": [
+        "#0000FF",
+        "#FF00FF"
+      ],
+      "tallasDisponibles": [
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Melinda%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Carina",
+      "imagenPrincipal": "src/assets/campo/Carina.webp",
+      "imagenSecundaria": "src/assets/campo/Carina-2.webp",
+      "nombreColor": "Azul",
+      "colorHex": "#0000FF",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Carina%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Ana Livia",
+      "imagenPrincipal": "src/assets/campo/Ana Livia.webp",
+      "nombreColor": "Verde Menta",
+      "colorHex": "#98FF98",
+      "tallasDisponibles": [
+        "XL",
+        "XXL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Ana%20Livia%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Eduarda",
+      "imagenPrincipal": "src/assets/campo/Eduarda.webp",
+      "nombreColor": "Magenta",
+      "colorHex": "#FF00FF",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Eduarda%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Alaia",
+      "imagenPrincipal": "src/assets/campo/Alaia.webp",
+      "nombreColor": "Azul / Negro",
+      "colorHex": [
+        "#0000FF",
+        "#000000"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Alaia%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Cari",
+      "imagenPrincipal": "src/assets/campo/Cari.webp",
+      "nombreColor": "Amarillo",
+      "colorHex": "#FFFF00",
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Cari%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Eloa",
+      "imagenPrincipal": "src/assets/campo/Eloa.webp",
+      "nombreColor": "Celeste",
+      "colorHex": "#87CEEB",
+      "tallasDisponibles": [
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Eloa%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Barbara",
+      "imagenPrincipal": "src/assets/campo/Barbara.webp",
+      "nombreColor": "Verde Menta / Celeste",
+      "colorHex": [
+        "#98FF98",
+        "#87CEEB"
+      ],
+      "tallasDisponibles": [
+        "XXS",
+        "XS",
+        "S",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Barbara%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Paula",
+      "imagenPrincipal": "src/assets/playa/Paula.webp",
+      "imagenSecundaria": "src/assets/playa/Paula-2.webp",
+      "nombreColor": "Lila /Vinotinto",
+      "colorHex": [
+        "#E6E6FA",
+        "#58111A"
+      ],
+      "tallasDisponibles": [
+        "S",
+        "M",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Paula%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Maite",
+      "imagenPrincipal": "src/assets/dia-tarde/Maite.webp",
+      "nombreColor": "Azul",
+      "colorHex": "#0000FF",
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Maite%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Jasmine",
+      "imagenPrincipal": "src/assets/playa/Jasmine.webp",
+      "nombreColor": "Turquesa",
+      "colorHex": "#40E0D0",
+      "tallasDisponibles": [
+        "XS",
+        "S"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Jasmine%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Cataleya",
+      "imagenPrincipal": "src/assets/playa/Cataleya.webp",
+      "nombreColor": "Lila",
+      "colorHex": "#E6E6FA",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Cataleya%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Astrid",
+      "imagenPrincipal": "src/assets/eventos-formales/Astrid.webp",
+      "nombreColor": "Azul / Verde menta",
+      "colorHex": [
+        "#0000FF",
+        "#98FF98"
+      ],
+      "tallasDisponibles": [
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Astrid%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Adele",
+      "imagenPrincipal": "src/assets/playa/Adele.webp",
+      "nombreColor": "Fucsia / Celeste",
+      "colorHex": [
+        "#FF00FF",
+        "#87CEEB"
+      ],
+      "tallasDisponibles": [
+        "S",
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Adele%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Sophia",
+      "imagenPrincipal": "src/assets/dia-tarde/Sophia.webp",
+      "nombreColor": "Celete / Terracota",
+      "colorHex": [
+        "#87CEEB",
+        "#E2725B"
+      ],
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Sophia%20de%20la%20categoria%20Campo"
+    },
+    {
+      "nombreVestido": "Nadia",
+      "imagenPrincipal": "src/assets/playa/Nadia.webp",
+      "nombreColor": "Amarillo",
+      "colorHex": "#FFFF00",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Nadia%20de%20la%20categoria%20Campo"
     }
   ],
   "Playa": [
@@ -869,6 +1446,96 @@ window.vestidosData = {
         "S"
       ],
       "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Jasmine%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Fiorella",
+      "imagenPrincipal": "src/assets/playa/Fiorella.webp",
+      "nombreColor": "Celeste",
+      "colorHex": "#87CEEB",
+      "tallasDisponibles": [
+        "L",
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Fiorella%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Cataleya",
+      "imagenPrincipal": "src/assets/playa/Cataleya.webp",
+      "nombreColor": "Lila",
+      "colorHex": "#E6E6FA",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Cataleya%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Nadia",
+      "imagenPrincipal": "src/assets/playa/Nadia.webp",
+      "nombreColor": "Amarillo",
+      "colorHex": "#FFFF00",
+      "tallasDisponibles": [
+        "M"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Nadia%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Carolina",
+      "imagenPrincipal": "src/assets/playa/Carolina.webp",
+      "nombreColor": "Rosado",
+      "colorHex": "#FFC0CB",
+      "tallasDisponibles": [
+        "S"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Carolina%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Sophia",
+      "imagenPrincipal": "src/assets/dia-tarde/Sophia.webp",
+      "nombreColor": "Celete / Terracota",
+      "colorHex": [
+        "#87CEEB",
+        "#E2725B"
+      ],
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Sophia%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Olivia",
+      "imagenPrincipal": "src/assets/campo/Olivia.webp",
+      "imagenSecundaria": "src/assets/campo/Olivia-2.webp",
+      "nombreColor": "Verde / Palo Rosa",
+      "colorHex": [
+        "#008000",
+        "#DDA0DD"
+      ],
+      "tallasDisponibles": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Olivia%20de%20la%20categoria%20Playa"
+    },
+    {
+      "nombreVestido": "Miranda",
+      "imagenPrincipal": "src/assets/dia-tarde/Miranda.webp",
+      "nombreColor": "Magenta/ Lila / Verde menta",
+      "colorHex": [
+        "#FF00FF",
+        "#E6E6FA",
+        "#98FF98"
+      ],
+      "tallasDisponibles": [
+        "L",
+        "M",
+        "XL"
+      ],
+      "mensajeWhatsapp": "https://wa.me/51966031218?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20del%20alquiler%20del%20vestido%20Miranda%20de%20la%20categoria%20Playa"
     }
   ]
 };
